@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " D ",
+    "DSD",
+    " E "
+  ],
+  "key": {
+    "D": "minecraft:ender_pearl",
+    "S": "minecraft:wheat_seeds",
+    "E": "minecraft:ender_pearl"
+  },
+  "result": {
+    "id": "o5_harvest:ender_pearl_seed"
+  }
+}

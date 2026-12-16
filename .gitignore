@@ -1,0 +1,8 @@
+/.gradle/
+/build/
+/libs/
+/META-INF/
+/data/
+/*.txt
+/*.log
+/*.zip

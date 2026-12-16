@@ -1,0 +1,15 @@
+allprojects {
+    afterEvaluate {
+        tasks.register('compileProbe', JavaCompile) {
+            source fileTree('probe') { include '**/*.java' }
+            classpath = sourceSets.main.compileClasspath
+            destinationDirectory = layout.buildDirectory.dir('probe')
+        }
+        tasks.register('probeJar', Jar) {
+            dependsOn 'compileProbe'
+            from layout.buildDirectory.dir('probe')
+            from('probe') { include 'META-INF/**' }
+            archiveFileName = 'o5-probe.jar'
+        }
+    }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "powah:energizing",
+  "ingredients": [
+    "o5_harvest:blaze_bundle"
+  ],
+  "energy": 1080000,
+  "result": {
+    "id": "powah:blazing_crystal_block"
+  }
+}

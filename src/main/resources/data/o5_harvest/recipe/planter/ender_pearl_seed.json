@@ -1,0 +1,15 @@
+{
+  "type": "agritechevolved:crop",
+  "seed": "o5_harvest:ender_pearl_seed",
+  "soils": [
+    "#agritechevolved:farmland_soils"
+  ],
+  "drops": [
+    {
+      "item": "minecraft:ender_pearl",
+      "min": 1,
+      "max": 1,
+      "chance": 1
+    }
+  ]
+}

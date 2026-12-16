@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " D ",
+    "DSD",
+    " E "
+  ],
+  "key": {
+    "D": "minecraft:rabbit_foot",
+    "S": "minecraft:wheat_seeds",
+    "E": "minecraft:ender_pearl"
+  },
+  "result": {
+    "id": "o5_harvest:rabbit_foot_seed"
+  }
+}
