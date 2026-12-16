@@ -4,7 +4,8 @@ license="All Rights Reserved"
 [[mods]]
 modId="o5_harvest"
 version="1.0.0"
-displayName="O5 Harvest"
+displayName="Diversity-Harvest"
+displayURL="https://github.com/WEI-zetao/Diversity-Harvest"
 [[mixins]]
 config="o5_harvest.mixins.json"
 [[dependencies.o5_harvest]]
