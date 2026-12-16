@@ -5,6 +5,3 @@ plugins {
 version = '1.0.0'
 java.toolchain.languageVersion = JavaLanguageVersion.of(25)
 neoForge { version = '26.3.0.115' }
-dependencies {
-    compileOnly fileTree(dir: 'libs', include: ['*.jar'])
-}

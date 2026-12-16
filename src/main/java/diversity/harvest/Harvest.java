@@ -10,7 +10,6 @@ import net.neoforged.neoforge.registries.DeferredRegister;
 public final class Harvest {
     public Harvest(IEventBus bus) {
         var items = DeferredRegister.createItems("diversity_harvest");
-        items.registerSimpleItem("blaze_bundle");
         for (String drop : new String[] {
             "rotten_flesh",
             "bone",
