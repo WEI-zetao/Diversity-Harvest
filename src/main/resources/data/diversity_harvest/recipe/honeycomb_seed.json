@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " D ",
+    "DSD",
+    " E "
+  ],
+  "key": {
+    "D": "minecraft:honeycomb",
+    "S": "minecraft:wheat_seeds",
+    "E": "minecraft:ender_pearl"
+  },
+  "result": {
+    "id": "diversity_harvest:honeycomb_seed"
+  }
+}

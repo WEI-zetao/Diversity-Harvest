@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "diversity.harvest.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": ["PlanterMixin", "TerminalMixin"],
+  "injectors": {"defaultRequire": 1}
+}

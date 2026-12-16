@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:blaze_rod",
+    "minecraft:blaze_rod",
+    "minecraft:blaze_rod",
+    "minecraft:blaze_rod",
+    "minecraft:blaze_rod",
+    "minecraft:blaze_rod",
+    "minecraft:blaze_rod",
+    "minecraft:blaze_rod",
+    "minecraft:blaze_rod"
+  ],
+  "result": {
+    "id": "diversity_harvest:blaze_bundle"
+  }
+}

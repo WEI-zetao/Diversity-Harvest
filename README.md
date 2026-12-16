@@ -1,4 +1,4 @@
-# O5 Harvest
+# Diversity-Harvest
 
 这是 O5 alpha.80 繁育种子客户端修复后的模组源码，包含 JEI 和 Pipez 兼容、高级种植盆、无线合成终端、种子和充能配方。
 

@@ -49,7 +49,7 @@ public class Probe {
             level.setBlockAndUpdate(pos, Blocks.AIR.defaultBlockState());
             level.setBlockAndUpdate(pos, block.defaultBlockState());
             var planter = (AdvancedPlanterBlockEntity) level.getBlockEntity(pos);
-            var seed = BuiltInRegistries.ITEM.getValue(Identifier.parse("o5_harvest:bone_seed"));
+            var seed = BuiltInRegistries.ITEM.getValue(Identifier.parse("diversity_harvest:bone_seed"));
             planter.inventory.set(0, ItemResource.of(seed), 1);
             planter.inventory.set(1, ItemResource.of(Blocks.FARMLAND.asItem()), 1);
             boolean found = false;
